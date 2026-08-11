@@ -1,0 +1,5 @@
+fastapi>=0.141,<1
+uvicorn[standard]>=0.52,<1
+pydantic>=2.13,<3
+zxcvbn==4.5.0
+pytest>=9,<10
